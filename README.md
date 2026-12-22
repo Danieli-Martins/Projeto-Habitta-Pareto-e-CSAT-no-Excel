@@ -7,7 +7,6 @@ Em operações de atendimento, priorizar apenas pelo maior volume esconde falhas
 - **Capacidade:** **327.317 atendimentos** (198.205 respostas de CSAT; média **4,02**), puxados por *Solicitação de serviço* (97.064) e *Reagendamento* (58.406).
 - **Dor (CSAT ≤ 2):** **17.305 detratores** (**8,7%** geral), liderados por *Técnico atrasado* (7.259 — **41,9%** dos detratores e **30,6%** de taxa entre respondentes) e *Reclamação* (3.006 — **17,4%** dos detratores e **30,4%** de taxa).
 
-![Dashboard Habitta - Volume de atendimento e CSAT](assets/dashboard-volume-csat.png)
 
 ## Pipeline de dados (Power Query)
 As bases de **motivo de contato** e **CSAT** foram consolidadas e tratadas antes de chegar à camada visual:
